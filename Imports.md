@@ -33,9 +33,9 @@ Example:
             }
             else
             {
-                ImportLibraryOrdinalFunction named_func = (ImportLibraryOrdinalFunction)func;
+                ImportLibraryOrdinalFunction ord_func = (ImportLibraryOrdinalFunction)func;
 
-                Console.WriteLine("    #" + named_func.Ordinal);
+                Console.WriteLine("    #" + ord_func.Ordinal);
             }
         }
     }
