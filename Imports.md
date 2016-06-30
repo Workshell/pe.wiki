@@ -13,9 +13,7 @@ Example:
 
     Imports imports = Imports.Get(ilt,hnt);
 
-Both `Imports` and `ImportLibrary` support `IEnumerable<T>` so you can easily iterate
-
-You can then iterate the imported libraries and functions.
+Both `Imports` and `ImportLibrary` support `IEnumerable<T>` so you can easily iterate the imported libraries and functions.
 
 Example:
 
