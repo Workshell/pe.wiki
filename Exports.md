@@ -4,7 +4,8 @@ Example:
 
     ExecutableImage image = ExecutableImage.Get(@"C:\Windows\explorer.exe");
     ExportDirectory directory = ExportDirectory.Get(image);
-    ExportTable<uint> function_addresses = ExportTable<uint>.GetFunctionAddressTable(directory);
+    ExportTable<uint> function_addresses = 
+        ExportTable<uint>.GetFunctionAddressTable(directory);
     ExportTable<uint> name_addresses = ExportTable<uint>.GetNameAddressTable(directory);
     ExportTable<ushort> ordinals = ExportTable<ushort>.GetOrdinalTable(directory);
 
