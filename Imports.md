@@ -7,7 +7,7 @@ For example:
     ImportAddressTables ilt = ImportAddressTables.Get(directory);
     ImportHintNameTable hnt = ImportHintNameTable.Get(directory);
 
-Once you have these you can then get an instance of `Imports` which will aggregate the data held in the above tables into something more easier to access, for example:
+These tables represent the raw import information within the executable, however they're somewhat clunky to use so instead once you have these you can then get an instance of `Imports`. `Imports` makes it far simpler to iterate and access the main import information. For example:
 
     Imports imports = Imports.Get(ilt,hnt);
 
