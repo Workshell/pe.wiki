@@ -1,9 +1,9 @@
-To get the Export Table for a Portable Executable you can get the tables that build the exports individually or you can can just supply an `ExecutableImage` instance.
+To get the exported functions for a Portable Executable you can get the tables that build the exports individually or you can can just supply an `ExecutableImage` instance.
 
 Example:
 
     var image = ExecutableImage.Get(@"C:\Windows\explorer.exe");
-    var exports = Exports.Get(directy,function_addresses,name_addresses,ordinals);
+    var exports = Exports.Get(image);
 
 `Exports` supports `IEnumerable<T>` so you can easily iterate the exported functions.
 
