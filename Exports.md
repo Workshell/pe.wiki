@@ -1,17 +1,8 @@
-To get the Export Table for a Portable Executable you need to get several other tables first including the _Export Directory_, _Export Function Address Table_, _Export Name Address Table_ and the _Export Name Ordinal Table_.
+To get the Export Table for a Portable Executable can get the tables that build the exports individually or you can can just supply an `ExecutableImage` instance.
 
 Example:
 
     var image = ExecutableImage.Get(@"C:\Windows\explorer.exe");
-    var directory = ExportDirectory.Get(image);
-    var function_addresses = ExportTable<uint>.GetFunctionAddressTable(directory);
-    var name_addresses = ExportTable<uint>.GetNameAddressTable(directory);
-    var ordinals = ExportTable<ushort>.GetOrdinalTable(directory);
-
-These tables represent the raw export information within the executable, however they're somewhat clunky to use so instead once you have these you can then get an instance of `Exports`. `Export` makes it far simpler to access the main export information. 
-
-Example:
-
     var exports = Exports.Get(directy,function_addresses,name_addresses,ordinals);
 
 `Exports` supports `IEnumerable<T>` so you can easily iterate the exported functions.
