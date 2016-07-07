@@ -1,4 +1,4 @@
-To get the Export Table for a Portable Executable can get the tables that build the exports individually or you can can just supply an `ExecutableImage` instance.
+To get the Export Table for a Portable Executable you can get the tables that build the exports individually or you can can just supply an `ExecutableImage` instance.
 
 Example:
 
