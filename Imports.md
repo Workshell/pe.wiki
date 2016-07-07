@@ -1,17 +1,9 @@
-To get the Import Table for a Portable Executable you need to get three other objects first, the _Import Directory_, the _Import Lookup Table_ and the _Hint & Name Table_.
+To get the imported functions for a Portable Executable you can get the tables that build the imports individually or you can can just supply an `ExecutableImage` instance.
 
 Example:
 
-    ExecutableImage image = ExecutableImage.Get(@"C:\Windows\explorer.exe");
-    ImportDirectory directory = ImportDirectory.Get(image);
-    ImportAddressTables ilt = ImportAddressTables.Get(directory);
-    ImportHintNameTable hnt = ImportHintNameTable.Get(directory);
-
-These tables represent the raw import information within the executable, however they're somewhat clunky to use so instead once you have these you can then get an instance of `Imports`. `Imports` makes it far simpler to access the main import information. 
-
-Example:
-
-    Imports imports = Imports.Get(ilt,hnt);
+    var image = ExecutableImage.Get(@"C:\Windows\explorer.exe");
+    var imports = Imports.Get(image);
 
 Both `Imports` and `ImportLibrary` support `IEnumerable<T>` so you can easily iterate the imported libraries and functions.
 
